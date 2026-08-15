@@ -199,14 +199,6 @@ export function Header() {
                           className="overflow-hidden flex flex-col items-start gap-2.5 pt-3 pb-1 pl-4 border-l-2 border-[#d75310]/50 mt-2"
                         >
                           <Link
-                            href="/hotsite-promocional"
-                            onClick={() => setIsDrawerOpen(false)}
-                            className="uppercase text-lg sm:text-xl md:text-2xl font-semibold text-zinc-400 hover:text-[#d75310] transition-colors"
-                            style={{ fontFamily: 'var(--font-manrope), sans-serif' }}
-                          >
-                            Hotsite Promocional
-                          </Link>
-                          <Link
                             href="/o-que-fazemos#web"
                             onClick={() => setIsDrawerOpen(false)}
                             className="uppercase text-lg sm:text-xl md:text-2xl font-semibold text-zinc-400 hover:text-[#d75310] transition-colors"
