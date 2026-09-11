@@ -21,6 +21,7 @@ const logos = [
   { src: "/clients/genesis.svg", className: "" },
   { src: "/clients/tsb.png", className: "scale-[2.5]" },
   { src: "/clients/condor.svg", className: "" },
+  { src: "/clients/comu.png", className: "" },
 ];
 
 export function ClientCarousel() {
