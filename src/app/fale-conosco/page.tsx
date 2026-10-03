@@ -63,7 +63,7 @@ export default function FaleConoscoPage() {
               className="text-sm sm:text-base uppercase tracking-[0.2em] text-zinc-400 font-semibold" 
               style={{ fontFamily: 'var(--font-manrope), sans-serif' }}
             >
-              Clientes
+              Quem já passou pela Viés
             </h2>
           </AnimatedSection>
         </div>
