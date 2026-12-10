@@ -21,7 +21,7 @@ const logos = [
   { src: "/clients/genesis.svg", className: "" },
   { src: "/clients/tsb.png", className: "scale-[2.5]" },
   { src: "/clients/condor.svg", className: "" },
-  { src: "/clients/comu.svg", className: "" },
+  { src: "/clients/comu-logo-novo.png", className: "" },
   { src: "/clients/logo-progressao.png", className: "" },
 ];
 
