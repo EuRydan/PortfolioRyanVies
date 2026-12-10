@@ -20,7 +20,7 @@ const logos = [
   { src: "/clients/nogueira-arquitetos.svg", className: "" },
   { src: "/clients/genesis.svg", className: "" },
   { src: "/clients/tsb.png", className: "scale-[2.5]" },
-  { src: "/clients/condor.png", className: "" },
+  { src: "/clients/condor.svg", className: "" },
   { src: "/clients/comu-logo-novo.png", className: "" },
   { src: "/clients/logo-progressao.png", className: "" },
 ];
