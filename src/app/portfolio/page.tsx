@@ -18,7 +18,6 @@ const projects = [
   { id: 'memvor', title: 'Memvor', tag: 'Produto, Web, UX e Branding', img: '/projects/covers/memvor.webp' },
   { id: 'teainter', title: 'Teainter', tag: 'Branding', img: '/projects/teainter/teainter-2.gif' },
   { id: 'lic', title: 'LIC', tag: 'Branding', img: '/projects/covers/lic.svg' },
-  { id: 'korre-club', title: 'Korre Club', tag: 'Branding', img: '/projects/covers/banner-korre-club.png' },
   { id: 'level-up', title: 'Level Up', tag: 'ID Visual', img: '/projects/covers/level-up.webp' },
   { id: 'voxis', title: 'Voxis', tag: 'Produto, UX e Branding', img: '/projects/voxis/voxis-9.png', customClass: 'scale-[1.15]' },
   { id: 'winners', title: 'Winners', tag: 'ID Visual', img: '/projects/covers/winners.png' },

@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { CaseCover } from "./CaseCover";
 
 const placeholderCases = [
-  { slug: "korre-club", title: "Korre Club", aspectRatio: "video" as const, coverImage: "/projects/covers/banner-korre-club.png" },
   { slug: "LIC", title: "LIC", aspectRatio: "video" as const, coverImage: "/projects/covers/lic.svg" },
   { slug: "level-up", title: "Level Up", aspectRatio: "video" as const, coverImage: "/projects/covers/level-up.webp" },
   { slug: "teainter", title: "TEAINTER", aspectRatio: "video" as const, coverImage: "/projects/teainter/teainter-2.gif" },
