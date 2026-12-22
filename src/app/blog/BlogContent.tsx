@@ -6,6 +6,24 @@ import Link from 'next/link';
 
 const articles = [
   {
+    id: 7,
+    title: 'Como ser diferente na era da IA, quando todo mundo pode criar tudo',
+    categories: ['Marca e estratégia'],
+    date: '22 Dez 2026',
+    image: '/marketing/capa-ia.webp',
+    slug: '/blog/como-ser-diferente-na-era-da-ia',
+    excerpt: 'A inteligência artificial deixou fácil produzir sites, textos e imagens. O efeito colateral é um mar de marcas iguais. Entenda o que a IA não substitui e como usar isso para sua empresa se destacar.'
+  },
+  {
+    id: 6,
+    title: 'UX design: por que a experiência do usuário decide o resultado do seu site ou app',
+    categories: ['UX design'],
+    date: '22 Dez 2026',
+    image: '/marketing/capa-ux-design.webp',
+    slug: '/blog/ux-design-por-que-a-experiencia-do-usuario-decide-o-resultado',
+    excerpt: 'Interface bonita não basta. Entenda o que é UX design de verdade, quanto custa ignorar a experiência do usuário e como um bom processo de UX transforma visitas em clientes.'
+  },
+  {
     id: 5,
     title: 'Conversão e landing page: como transformar visitante em lead com estratégia',
     categories: ['Conversão e landing pages'],
@@ -52,7 +70,7 @@ const articles = [
   }
 ];
 
-const categories = ['Todos', 'Criação de sites', 'Criação de produto digital', 'Conversão e landing pages', 'Site no RJ', 'Performance e SEO', 'Segurança de sites'];
+const categories = ['Todos', 'UX design', 'Marca e estratégia', 'Criação de sites', 'Criação de produto digital', 'Conversão e landing pages', 'Site no RJ', 'Performance e SEO', 'Segurança de sites'];
 
 export function BlogContent() {
   const [activeCategory, setActiveCategory] = useState('Todos');
