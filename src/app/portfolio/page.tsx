@@ -23,6 +23,7 @@ const projects = [
   { id: 'comu-pass', title: 'Comu Pass', tag: 'Produto, Web e UX', img: '/projects/covers/comu-pass.webp' },
   { id: 'gigantes-de-nazare', title: 'Gigantes de Nazaré', tag: 'Material On/Off', img: '/projects/covers/GN.gif' },
   { id: 'gamelog', title: 'GameLog', tag: 'Produto, App e UX', img: '/projects/covers/gamelog.webp' },
+  { id: 'mmmovies', title: 'MM Movies', tag: 'Web e UX', img: '/projects/covers/mmmovies.webp' },
 ];
 
 import { VideoBanner } from '@/components/ui/VideoBanner';
