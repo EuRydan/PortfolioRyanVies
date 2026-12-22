@@ -140,7 +140,7 @@ export default function Home() {
             
             {/* Projeto 1 */}
             <AnimatedSection delay={0.1} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/memvor" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/covers/memvor.webp" alt="Capa do projeto Memvor" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
@@ -157,7 +157,7 @@ export default function Home() {
 
             {/* Projeto 2 */}
             <AnimatedSection delay={0.2} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/teainter" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/teainter/teainter-2.gif" alt="Capa do projeto Teainter" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
@@ -174,7 +174,7 @@ export default function Home() {
 
             {/* Projeto 4 */}
             <AnimatedSection delay={0.4} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/colegio-omega" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/covers/colegio-omega.webp" alt="Capa do projeto Colégio Omega" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
@@ -191,7 +191,7 @@ export default function Home() {
 
             {/* Projeto 5 */}
             <AnimatedSection delay={0.5} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/voxis" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/voxis/voxis-9.png" alt="Capa do projeto Voxis" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover scale-[1.15] md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
@@ -208,7 +208,7 @@ export default function Home() {
 
             {/* Projeto 6 */}
             <AnimatedSection delay={0.6} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/comu-pass" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/covers/comu-pass.webp" alt="Capa do projeto Comu Pass" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
@@ -225,7 +225,7 @@ export default function Home() {
 
             {/* Projeto 7 */}
             <AnimatedSection delay={0.7} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/gigantes-de-nazare" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/covers/GN.gif" alt="Capa do projeto GN" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
@@ -242,7 +242,7 @@ export default function Home() {
 
             {/* Projeto 8 */}
             <AnimatedSection delay={0.8} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/lic" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/covers/lic.svg" alt="Capa do projeto LIC" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
@@ -259,7 +259,7 @@ export default function Home() {
 
             {/* Projeto 9 */}
             <AnimatedSection delay={0.9} effect="pop">
-              <Link href="/portfolio" className="block">
+              <Link href="/portfolio/gamelog" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
                   <Image src="/projects/covers/gamelog.webp" alt="Capa do projeto GameLog" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
