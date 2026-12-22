@@ -79,7 +79,7 @@ export default function Home() {
                   className="text-2xl sm:text-3xl lg:text-4xl font-medium leading-[1.3] text-zinc-100" 
                   style={{ fontFamily: 'var(--font-manrope), sans-serif' }}
                 >
-                  Somos um laboratório criativo de design e tecnologia. Transformamos ideias em produtos digitais e marcas com alto impacto visual e estratégico.
+                  Somos um laboratório criativo de ux design e tecnologia. Transformamos ideias em produtos digitais para marcas com alto impacto visual e estratégico.
                 </p>
               </AnimatedSection>
               
@@ -88,38 +88,21 @@ export default function Home() {
 
           </div>
 
-          {/* 3 Columns Row: Text/CTA, Ryan, Certification */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-6 xl:gap-8 mt-12 md:mt-20 items-stretch">
+          {/* 2 Columns Row: Text/CTA, Certification */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-6 xl:gap-8 mt-12 md:mt-20 items-stretch">
             {/* Coluna 1: Texto Institucional & CTA */}
             <AnimatedSection delay={0.15} className="flex flex-col justify-between text-left h-full">
               <div>
                 <p className="text-zinc-400 text-base md:text-lg leading-relaxed mb-6">
-                  Vies é uma empresa 100% carioca da gema, mas atendendo o Brasil inteiro utilizando Design e tecnologia para resolver problemas.
+                  Atendendo o Brasil inteiro utilizando Design e tecnologia para resolver problemas.
                 </p>
                 <p className="text-zinc-400 text-base md:text-lg leading-relaxed mb-8">
-                  Combinamos design de produto, desenvolvimento web e uma obsessão por performance e segurança, entregando projetos do início ao fim, sem terceirizar o que importa.
+                  Combinamos design de produto, UX, desenvolvimento, performance e segurança, entregando projetos do início ao fim, sem terceirizar o que importa.
                 </p>
               </div>
               <div className="mt-auto pt-2">
                 <QuoteButton />
               </div>
-            </AnimatedSection>
-
-            {/* Coluna 2: Ryan Ferreira */}
-            <AnimatedSection delay={0.2} className="flex flex-col">
-              <div className="relative aspect-[348/463] w-full bg-zinc-800 rounded-lg overflow-hidden mb-4">
-                <img 
-                  src="/Ryan.png" 
-                  alt="Ryan Ferreira" 
-                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" 
-                />
-              </div>
-              <span className="text-white font-bold uppercase tracking-wider text-sm mb-1" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>
-                Ryan Ferreira
-              </span>
-              <span className="text-zinc-400 text-xs font-medium">
-                Fundador e Designer de Produtos
-              </span>
             </AnimatedSection>
 
             {/* Coluna 3: Certificação UX */}
@@ -193,13 +176,13 @@ export default function Home() {
             <AnimatedSection delay={0.4} effect="pop">
               <Link href="/portfolio" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
-                  <Image src="/projects/covers/level-up.webp" alt="Capa do projeto Level Up" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
+                  <Image src="/projects/covers/colegio-omega.webp" alt="Capa do projeto Colégio Omega" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
                     <div className="flex flex-col transform translate-y-10 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
                       <h3 className="text-2xl md:text-3xl font-bold text-white tracking-widest uppercase" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>
-                        Level Up
+                        Colégio Omega
                       </h3>
-                      <span className="text-white/90 uppercase text-xs md:text-sm tracking-[0.2em] mt-2 font-medium">ID Visual</span>
+                      <span className="text-white/90 uppercase text-xs md:text-sm tracking-[0.2em] mt-2 font-medium">Web, UX e Rebranding</span>
                     </div>
                   </div>
                 </div>
@@ -227,13 +210,13 @@ export default function Home() {
             <AnimatedSection delay={0.6} effect="pop">
               <Link href="/portfolio" className="block">
                 <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
-                  <Image src="/projects/covers/winners.png" alt="Capa do projeto Winners" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
+                  <Image src="/projects/covers/comu-pass.webp" alt="Capa do projeto Comu Pass" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
                   <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
                     <div className="flex flex-col transform translate-y-10 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
                       <h3 className="text-2xl md:text-3xl font-bold text-white tracking-widest uppercase" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>
-                        Winners
+                        Comu Pass
                       </h3>
-                      <span className="text-white/90 uppercase text-xs md:text-sm tracking-[0.2em] mt-2 font-medium">ID Visual</span>
+                      <span className="text-white/90 uppercase text-xs md:text-sm tracking-[0.2em] mt-2 font-medium">Produto, Web e UX</span>
                     </div>
                   </div>
                 </div>
@@ -268,6 +251,23 @@ export default function Home() {
                         LIC
                       </h3>
                       <span className="text-white/90 uppercase text-xs md:text-sm tracking-[0.2em] mt-2 font-medium">Branding, Id. Visual</span>
+                    </div>
+                  </div>
+                </div>
+              </Link>
+            </AnimatedSection>
+
+            {/* Projeto 9 */}
+            <AnimatedSection delay={0.9} effect="pop">
+              <Link href="/portfolio" className="block">
+                <div className="group cursor-crosshair relative w-full aspect-[4/3] bg-zinc-800 overflow-hidden">
+                  <Image src="/projects/covers/gamelog.webp" alt="Capa do projeto GameLog" fill sizes="(max-width: 768px) 100vw, 50vw" className="absolute inset-0 w-full h-full object-cover md:grayscale group-hover:grayscale-0 transition-all duration-700" />
+                  <div className="absolute inset-0 bg-black/70 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-start p-6 md:p-8">
+                    <div className="flex flex-col transform translate-y-10 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-500">
+                      <h3 className="text-2xl md:text-3xl font-bold text-white tracking-widest uppercase" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>
+                        GameLog
+                      </h3>
+                      <span className="text-white/90 uppercase text-xs md:text-sm tracking-[0.2em] mt-2 font-medium">Produto, App e UX</span>
                     </div>
                   </div>
                 </div>

@@ -42,9 +42,9 @@ export function ScrollRevealStats() {
     >
       <div className="col-span-2">
         <h3 className="text-4xl sm:text-5xl font-bold text-white mb-2 flex" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>
-          <motion.span>{rounded}</motion.span>+
+          +<motion.span>{rounded}</motion.span>
         </h3>
-        <p className="text-zinc-400 text-sm sm:text-base">Clientes atendidos</p>
+        <p className="text-zinc-400 text-sm sm:text-base">Projetos finalizados</p>
       </div>
       <div className="col-span-2">
         <h3 className="text-4xl sm:text-5xl font-bold text-white mb-2" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>Design</h3>
