@@ -19,7 +19,7 @@ export default function ProjectPage() {
       {/* Wrapper do Split Layout */}
       <ProjectSplitLayout
         leftImages={[
-          <Image key="1" src="/projects/covers/gamelog.webp" alt="GameLog no celular" width={1600} height={1200} className="w-full h-full object-cover" />,
+          <Image key="1" src="/projects/covers/gamelog.webp" alt="GameLog no notebook e no celular" width={1600} height={1200} className="w-full h-full object-cover" />,
           <Image key="2" src="/projects/gamelog/gamelog-1.webp" alt="Telas de descoberta e busca do GameLog" width={1920} height={1138} className="w-full h-auto block" />,
           <Image key="3" src="/projects/gamelog/gamelog-2.webp" alt="Telas de avaliação, análise e compartilhamento do GameLog" width={1920} height={1138} className="w-full h-auto block" />,
           <Image key="4" src="/projects/gamelog/gamelog-3.webp" alt="Telas de biblioteca, listas e feed do GameLog" width={1920} height={1138} className="w-full h-auto block" />

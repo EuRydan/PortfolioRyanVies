@@ -19,7 +19,7 @@ export default function ProjectPage() {
       {/* Wrapper do Split Layout */}
       <ProjectSplitLayout
         leftImages={[
-          <Image key="1" src="/projects/comu-pass/comu-home.webp" alt="Home da Comu" width={1440} height={900} className="w-full h-full object-cover" />,
+          <Image key="1" src="/projects/covers/comu-pass.webp" alt="Site da Comu no notebook e no celular" width={1600} height={1200} className="w-full h-full object-cover" />,
           <Image key="2" src="/projects/comu-pass/comu-pass.webp" alt="Página da Comu Pass" width={1440} height={900} className="w-full h-auto block" />,
           <Image key="3" src="/projects/comu-pass/comu-pass-full.webp" alt="Página completa da Comu Pass" width={1440} height={6569} className="w-full h-auto block" />,
           <Image key="4" src="/projects/comu-pass/comu-radar.webp" alt="Comu Radar, curadoria de eventos" width={1440} height={900} className="w-full h-auto block" />

@@ -19,7 +19,8 @@ export default function ProjectPage() {
       {/* Wrapper do Split Layout */}
       <ProjectSplitLayout
         leftImages={[
-          <Image key="1" src="/projects/colegio-omega/home_full.webp" alt="Home completa do novo site do Colégio Omega" width={1600} height={7472} className="w-full h-auto block" />,
+          <Image key="1" src="/projects/covers/colegio-omega.webp" alt="Site do Colégio Omega no notebook e no celular" width={1600} height={1200} className="w-full h-full object-cover" />,
+          <Image key="2" src="/projects/colegio-omega/home_full.webp" alt="Home completa do novo site do Colégio Omega" width={1600} height={7472} className="w-full h-auto block" />,
           <Image key="3" src="/projects/colegio-omega/colegio_fold.webp" alt="Página O Colégio" width={1600} height={1000} className="w-full h-auto block" />,
           <Image key="4" src="/projects/colegio-omega/ensino_fold.webp" alt="Página de Ensino" width={1600} height={1000} className="w-full h-auto block" />,
           <Image key="5" src="/projects/colegio-omega/matriculas_fold.webp" alt="Página de Matrículas" width={1600} height={1000} className="w-full h-auto block" />,
