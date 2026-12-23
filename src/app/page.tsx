@@ -487,6 +487,31 @@ export default function Home() {
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 xl:grid-cols-6 gap-6 lg:gap-8">
               {/* Article 1 */}
               <AnimatedSection delay={0.1}>
+                <Link href="/blog/ia-em-2027-e-tendencias-de-design" className="group block h-full flex flex-col">
+                  <div className="relative w-full aspect-square overflow-hidden mb-5 bg-zinc-100 rounded-none">
+                    <Image src="/marketing/capa-2027.webp" alt="Tendências" fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" />
+                  </div>
+                  <div className="flex flex-col">
+                    <div className="flex items-center gap-3 mb-2">
+                      <span className="text-[#d75310] text-[10px] md:text-xs font-bold uppercase tracking-wider">
+                        Tendências
+                      </span>
+                      <span className="text-zinc-500 text-[10px] md:text-xs font-medium">
+                        23 Dez 2026
+                      </span>
+                    </div>
+                    <h4 className="text-lg md:text-xl font-bold text-zinc-900 mb-2 group-hover:text-[#d75310] transition-colors leading-snug" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>
+                      IA em 2027 e as tendências de design que vão moldar sites e produtos digitais
+                    </h4>
+                    <p className="text-zinc-600 text-xs md:text-sm leading-relaxed line-clamp-2">
+                      Agentes de IA, busca generativa, interfaces que se adaptam e uma estética que valoriza o humano. Veja o que deve mudar em 2027 e como preparar o site e o produto da sua empresa.
+                    </p>
+                  </div>
+                </Link>
+              </AnimatedSection>
+
+              {/* Article 2 */}
+              <AnimatedSection delay={0.2}>
                 <Link href="/blog/como-ser-diferente-na-era-da-ia" className="group block h-full flex flex-col">
                   <div className="relative w-full aspect-square overflow-hidden mb-5 bg-zinc-100 rounded-none">
                     <Image src="/marketing/capa-ia.webp" alt="Marca e estratégia" fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" />
@@ -510,8 +535,8 @@ export default function Home() {
                 </Link>
               </AnimatedSection>
 
-              {/* Article 2 */}
-              <AnimatedSection delay={0.2}>
+              {/* Article 3 */}
+              <AnimatedSection delay={0.3}>
                 <Link href="/blog/ux-design-por-que-a-experiencia-do-usuario-decide-o-resultado" className="group block h-full flex flex-col">
                   <div className="relative w-full aspect-square overflow-hidden mb-5 bg-zinc-100 rounded-none">
                     <Image src="/marketing/capa-ux-design.webp" alt="UX design" fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" />
@@ -530,31 +555,6 @@ export default function Home() {
                     </h4>
                     <p className="text-zinc-600 text-xs md:text-sm leading-relaxed line-clamp-2">
                       Interface bonita não basta. Entenda o que é UX design de verdade, quanto custa ignorar a experiência do usuário e como um bom processo de UX transforma visitas em clientes.
-                    </p>
-                  </div>
-                </Link>
-              </AnimatedSection>
-
-              {/* Article 3 */}
-              <AnimatedSection delay={0.3}>
-                <Link href="/blog/conversao-e-landing-page-como-transformar-visitante-em-lead" className="group block h-full flex flex-col">
-                  <div className="relative w-full aspect-square overflow-hidden mb-5 bg-zinc-100 rounded-none">
-                    <Image src="/marketing/pexels-tranmautritam-326514.jpg" alt="Conversão e landing pages" fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw" className="w-full h-full object-cover md:grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" />
-                  </div>
-                  <div className="flex flex-col">
-                    <div className="flex items-center gap-3 mb-2">
-                      <span className="text-[#d75310] text-[10px] md:text-xs font-bold uppercase tracking-wider">
-                        Conversão e landing pages
-                      </span>
-                      <span className="text-zinc-500 text-[10px] md:text-xs font-medium">
-                        28 Jul 2026
-                      </span>
-                    </div>
-                    <h4 className="text-lg md:text-xl font-bold text-zinc-900 mb-2 group-hover:text-[#d75310] transition-colors leading-snug" style={{ fontFamily: 'var(--font-manrope), sans-serif' }}>
-                      Conversão e landing page: como transformar visitante em lead com estratégia
-                    </h4>
-                    <p className="text-zinc-600 text-xs md:text-sm leading-relaxed line-clamp-2">
-                      Uma landing page bonita não garante resultado. Entenda o que realmente aumenta conversão, os erros que derrubam performance e como estruturar uma página pensada para gerar leads de verdade.
                     </p>
                   </div>
                 </Link>

@@ -6,6 +6,15 @@ import Link from 'next/link';
 
 const articles = [
   {
+    id: 8,
+    title: 'IA em 2027 e as tendências de design que vão moldar sites e produtos digitais',
+    categories: ['Tendências'],
+    date: '23 Dez 2026',
+    image: '/marketing/capa-2027.webp',
+    slug: '/blog/ia-em-2027-e-tendencias-de-design',
+    excerpt: 'Agentes de IA, busca generativa, interfaces que se adaptam e uma estética que valoriza o humano. Veja o que deve mudar em 2027 e como preparar o site e o produto da sua empresa.'
+  },
+  {
     id: 7,
     title: 'Como ser diferente na era da IA, quando todo mundo pode criar tudo',
     categories: ['Marca e estratégia'],
@@ -70,7 +79,7 @@ const articles = [
   }
 ];
 
-const categories = ['Todos', 'UX design', 'Marca e estratégia', 'Criação de sites', 'Criação de produto digital', 'Conversão e landing pages', 'Site no RJ', 'Performance e SEO', 'Segurança de sites'];
+const categories = ['Todos', 'Tendências', 'UX design', 'Marca e estratégia', 'Criação de sites', 'Criação de produto digital', 'Conversão e landing pages', 'Site no RJ', 'Performance e SEO', 'Segurança de sites'];
 
 export function BlogContent() {
   const [activeCategory, setActiveCategory] = useState('Todos');
